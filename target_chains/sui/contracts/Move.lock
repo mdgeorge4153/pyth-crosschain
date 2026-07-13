@@ -2,6 +2,8 @@
 
 [move]
 version = 0
+manifest_digest = "2BBC1C830D37BC645DF8AA2081CA8FDE469C7E164CF37F31B09B3599D986397C"
+deps_digest = "3C4103934B1E040BB6B23F1D610B4EF9F2F1166A50A104EADCF77467C004C600"
 
 dependencies = [
   { name = "Sui" },
@@ -22,7 +24,7 @@ dependencies = [
 
 [[move.package]]
 name = "Wormhole"
-source = { git = "https://github.com/wormhole-foundation/wormhole.git", rev = "d050ad1d67a5b7da9fb65030aad12ef5d774ccad", subdir = "sui/wormhole" }
+source = { git = "https://github.com/mdgeorge4153/wormhole.git", rev = "0fc3484020cf4f2571544515d63b340f55eed13c", subdir = "sui/wormhole" }
 
 dependencies = [
   { name = "Sui" },

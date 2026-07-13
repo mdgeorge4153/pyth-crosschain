@@ -7,11 +7,14 @@ git = "https://github.com/MystenLabs/sui.git"
 subdir = "crates/sui-framework/packages/sui-framework"
 rev = "09b2081498366df936abae26eea4b2d5cafb2788"
 
+# Pinned to a SHA that records wormhole's Sui mainnet published address.
+# Upstream's manifest at this revision leaves it unset, and the branch the
+# mainnet build referenced (sui-upgrade-mainnet) no longer exists.
 [dependencies.Wormhole]
-git = "https://github.com/wormhole-foundation/wormhole.git"
+git = "https://github.com/mdgeorge4153/wormhole.git"
 subdir = "sui/wormhole"
-rev = "d050ad1d67a5b7da9fb65030aad12ef5d774ccad"
+rev = "0fc3484020cf4f2571544515d63b340f55eed13c"
 
 [addresses]
-pyth = "0x00b53b0f4174108627fbee72e2498b58d6a2714cded53fac537034c220d26302"
+pyth = "0x0"
 wormhole = "0x5306f64e312b581766351c07af79c72fcb1cd25147157fdc2f8ad76de9a3fb6a"

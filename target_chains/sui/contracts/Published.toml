@@ -1,0 +1,19 @@
+# Publication metadata for the Pyth Sui package.
+#
+# This branch pins the source, dependencies and toolchain of the package that is
+# actually deployed on Sui mainnet, so that it verifies out of the box:
+#
+#     sui client switch --env mainnet
+#     sui client verify-source target_chains/sui/contracts
+#
+# The deployed package (version 2) was built from this commit in October 2023.
+# It is NOT the same source as the repository's main branch, which has since
+# advanced and is not what is on chain.
+
+[published.mainnet]
+chain-id = "35834a8a"
+original-id = "0x8d97f1cd6ac663735be08d1d2b6d02a159e711586461306ce60a2b7a6a565a9e"
+published-at = "0x04e20ddf36af412a4096f9014f4a565af9e812db9a05cc40254846cf6ed0ad91"
+version = 2
+toolchain-version = "1.12.2"
+build-config = { flavor = "sui", edition = "legacy" }
